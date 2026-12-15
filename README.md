@@ -11,6 +11,10 @@ LessonDocket helps independent tutors and music teachers schedule lessons, recor
 
 Download is free. Access starts with a three-day trial through the App Store. A one-time purchase unlocks continued use.
 
+## Product website
+
+Read the [English and Simplified Chinese product guide](https://chenkaitech.github.io/LessonDocket/).
+
 ## Getting started
 
 1. Add a client and their lesson rate.
